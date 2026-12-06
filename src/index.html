@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>SupplyDesk · University Supply Office</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside>
+      <header>
+        <strong id="brand"></strong><small>University Supply Office</small>
+      </header>
+      <nav id="menu"></nav>
+      <footer>
+        ● &nbsp; Prototype workspace<small
+          >Sample data · Saved in this browser</small
+        >
+      </footer>
+    </aside>
+    <main>
+      <section>
+        <div id="crumb"></div>
+        <div class="row">
+          Demo role
+          <select id="role" aria-label="Demo role" onchange="go(0)">
+            <option>Supply staff</option>
+            <option>Requester</option>
+            <option>Supervisor</option>
+            <option>Management</option>
+          </select>
+        </div>
+      </section>
+      <summary id="screenArea"></summary>
+    </main>
+    <dialog id="modal"><form id="f"></form></dialog>
+    <script src="vendor/jsQR.js"></script>
+    <script src="labels.js"></script>
+    <script src="scanner.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
